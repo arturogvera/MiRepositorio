@@ -38,7 +38,7 @@ Hola, soy Arturo Vera, estudiante de Ingeniería en Desarrollo de Software.
 
 
 
-\* (Escribe los que consideres)
+\* Phyton
 
 
 
@@ -79,6 +79,4 @@ Deseo especializarme en desarrollo de software, inteligencia artificial y empren
 \* Escuchar música
 
 \* Aprender nuevas tecnologías
-
-
 
